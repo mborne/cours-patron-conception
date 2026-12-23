@@ -52,7 +52,7 @@ Pour comprendre l'intérêt des classes, il faut d'abord comprendre l'intérêt 
 
 Sans :
 
-```c
+```cpp
 bool intersects(
     double x1, double y1,
     double x2, double y2
@@ -66,11 +66,11 @@ bool intersects(
 
 Avec :
 
-```c
+```cpp
 struct Interval {
     double lower ;
     double upper ;
-}
+};
 
 bool intersects(Interval a, Interval b){
     //
@@ -93,7 +93,7 @@ Prenons un autre cas d'école où un utilitaire convertit des coordonnées en un
 
 Sans :
 
-```c
+```cpp
 string to_json(
     double x,
     double y
@@ -107,11 +107,11 @@ string to_json(
 
 Avec :
 
-```c
+```cpp
 struct Coordinate {
     double x ;
     double y ;
-}
+};
 
 string to_json(Coordinate coordinate){
     //...
@@ -128,13 +128,13 @@ Si nous ajoutons un Z optionnel, **combien d'appels faudra-t-il modifier** pour 
 
 ## Intérêt des constructeurs (1/2)
 
-Pour comprendre l'intérêt des constructeurs, il faut s'intéresser à la **sécurisation de l'initialisation des objets**. Restons sur les cas des coordonnées :
+Pour comprendre l'intérêt des constructeurs, il faut s'intéresser à la **sécurisation de l'initialisation des objets**. Restons sur le cas des coordonnées :
 
 <div class="col">
 
 Sans constructeur :
 
-```c
+```cpp
 Coordinate c ;
 c.x = 3.0;
 c.y = 4.0;
@@ -162,7 +162,7 @@ Quel est l'apport de la deuxième approche :
 
 En l'absence du concept de constructeur, nous pouvons bien sûr définir une fonction utilitaire :
 
-```c
+```cpp
 Coordinate create_coordinate(double x, double y){
     Coordinate c ;
     c.x = x;
@@ -218,7 +218,7 @@ Après un an, nous aurons envie de **changer la modélisation** pour stocker la 
 
 </div>
 
-> En Python, il serait possible d'implémenter [`__getattr__`](https://docs.python.org/3/reference/datamodel.html#object.__getattr__) ou d'utiliser le décorateur [@property](https://docs.python.org/3/library/functions.html#property) pour éviter un changement cassant.
+> En Python, il serait possible d'implémenter [`__getattr__`](https://docs.python.org/3/reference/datamodel.html#object.__getattr__) ou d'utiliser le décorateur [@property](https://docs.python.org/3/builtins/functions.html#property) pour éviter un changement cassant.
 
 ---
 
@@ -258,7 +258,7 @@ Quel est l'intérêt de l'utilisation d'une méthode abstraite `render` dans la 
 
 Quel est l'**apport du polymorphisme par rapport à la conditionnelle** ci-après ?
 
-```js
+```ts
 function render(canvas: Canvas, shape: Shape){
   if ( shape instanceof Circle ){
     // dessin d'un cercle
@@ -320,7 +320,7 @@ Par exemple, en renvoyant un tableau, nous imposerons le chargement en RAM :
 
 ```ts
 interface Database {
-    query(String sql, String[] params): Row[];
+    query(sql: string, params: string[]): Row[];
 }
 ```
 
