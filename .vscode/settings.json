@@ -3,5 +3,5 @@
         "./node_modules/@mborne/marp-themes/dist/geodata-paris.css",
         "./theme/cours.css"
     ],
-    "markdown.marp.enableHtml": true
+    "markdown.marp.html": "all"
 }
