@@ -1,21 +1,21 @@
 /**
  * @theme cours
  *
- * Extension du thème "geodata" (charte Géodata Paris, récupéré par `npm run theme`)
+ * Extension du thème "geodata-paris" (charte Géodata Paris, paquet `@mborne/marp-themes`)
  * pour les besoins spécifiques du cours.
  */
 
-@import 'geodata';
+@import 'geodata-paris';
 
 /* ---------- Deux colonnes : les éléments hors colonnes occupent toute la largeur ---------- */
 
-section.colonnes {
+section.columns {
   grid-template-rows: none;
   grid-auto-rows: min-content;
   row-gap: 0;
 }
 
-section.colonnes > :not(.col):not(header):not(footer) {
+section.columns > :not(.col):not(header):not(footer) {
   grid-column: 1 / -1;
 }
 
@@ -52,7 +52,7 @@ section.colonnes > :not(.col):not(header):not(footer) {
 .legende {
   display: block;
   font-size: 18px;
-  color: var(--gp-texte);
+  color: var(--text);
 }
 
 /* ---------- Notes en texte réduit ---------- */
