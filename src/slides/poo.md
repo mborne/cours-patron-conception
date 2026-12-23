@@ -7,7 +7,7 @@ title: Comprendre la POO
 footer: Les patrons de conception — Mickaël Borne — novembre 2026
 ---
 
-<!-- _class: titre -->
+<!-- _class: title -->
 <!-- _paginate: skip -->
 <!-- _footer: "" -->
 
@@ -36,7 +36,7 @@ footer: Les patrons de conception — Mickaël Borne — novembre 2026
 
 ---
 
-<!-- _class: colonnes dense -->
+<!-- _class: columns dense -->
 
 ## Intérêt des classes et des attributs (1/2)
 
@@ -77,7 +77,7 @@ Quel est l'apport de la deuxième approche en matière d'**abstraction**, de **c
 
 ---
 
-<!-- _class: colonnes dense -->
+<!-- _class: columns dense -->
 
 ## Intérêt des classes et des attributs (2/2)
 
@@ -118,7 +118,7 @@ Si nous ajoutons un Z optionnel, **combien d'appels faudra-t-il modifier** pour 
 
 ---
 
-<!-- _class: colonnes -->
+<!-- _class: columns -->
 
 ## Intérêt des constructeurs (1/2)
 
@@ -169,7 +169,7 @@ Le **concept de constructeur impose tout simplement l'utilisation de cette fonct
 
 ---
 
-<!-- _class: colonnes dense -->
+<!-- _class: columns dense -->
 
 ## Intérêt de l'encapsulation (1/3)
 
@@ -195,7 +195,7 @@ Pour comprendre l'intérêt de ce mot clé, imaginons que nous stockons des pers
 
 ---
 
-<!-- _class: colonnes dense -->
+<!-- _class: columns dense -->
 
 ## Intérêt de l'encapsulation (2/3)
 
@@ -237,7 +237,7 @@ Il sera plutôt question d'**exposer uniquement ce qui doit l'être**. En outre,
 
 ---
 
-<!-- _class: colonnes dense -->
+<!-- _class: columns dense -->
 
 ## Intérêt du polymorphisme
 
@@ -268,7 +268,7 @@ function render(canvas: Canvas, shape: Shape){
 
 ---
 
-<!-- _class: colonnes dense -->
+<!-- _class: columns dense -->
 
 ## Intérêt des interfaces
 
@@ -333,7 +333,7 @@ Certains langages (Java, PHP, TypeScript…) permettent de définir des **classe
 
 ---
 
-<!-- _class: fin -->
+<!-- _class: end -->
 <!-- _paginate: skip -->
 <!-- _footer: "" -->
 

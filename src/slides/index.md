@@ -7,7 +7,7 @@ title: Les patrons de conception
 footer: Les patrons de conception — Mickaël Borne — novembre 2026
 ---
 
-<!-- _class: titre -->
+<!-- _class: title -->
 <!-- _paginate: skip -->
 <!-- _footer: "" -->
 
@@ -21,7 +21,7 @@ Mickaël Borne
 
 ---
 
-<!-- _class: colonnes -->
+<!-- _class: columns -->
 
 ## Plan
 
@@ -45,7 +45,7 @@ Mickaël Borne
 
 ---
 
-<!-- _class: chapitre -->
+<!-- _class: chapter -->
 <!-- _paginate: hold -->
 
 ###### 01
@@ -70,7 +70,7 @@ De nombreux événements conduiront à modifier le code d'une application :
 
 ---
 
-<!-- _class: violet -->
+<!-- _class: invert -->
 
 > **Sans effort de conception**, plus le temps passera, plus il sera **difficile, coûteux et risqué** de traiter ces changements.
 
@@ -105,7 +105,7 @@ Ce cours s'inspire de **« Design patterns : tête la première »** d'Eric Free
 
 ---
 
-<!-- _class: chapitre -->
+<!-- _class: chapter -->
 <!-- _paginate: hold -->
 <!-- header: "" -->
 
@@ -142,7 +142,7 @@ De nombreux programmeurs manipulent des objets sans forcément en avoir conscien
 
 ---
 
-<!-- _class: colonnes -->
+<!-- _class: columns -->
 
 ## Des concepts à connaître
 
@@ -239,7 +239,7 @@ const nombreUtilisateursMajeurs = userRepo.getUsers() // POO
 
 ---
 
-<!-- _class: chapitre -->
+<!-- _class: chapter -->
 <!-- _paginate: hold -->
 <!-- header: "" -->
 
@@ -265,7 +265,7 @@ Nous allons commencer par **5 principes fondamentaux** regroupés dans l'acronym
 
 ---
 
-<!-- _class: colonnes -->
+<!-- _class: columns -->
 
 ## (S)ingle Responsibility Principle
 
@@ -289,7 +289,7 @@ Cette classe permet la lecture des communes à partir d'un fichier [ADMINEXPRESS
 
 ---
 
-<!-- _class: colonnes -->
+<!-- _class: columns -->
 
 ## (O)pen Closed Principle
 
@@ -312,7 +312,7 @@ Pour modifier le comportement d'une classe, je peux en hériter et surcharger un
 
 ---
 
-<!-- _class: colonnes dense -->
+<!-- _class: columns dense -->
 
 ## (L)iskov Substitution Principle
 
@@ -337,7 +337,7 @@ Avant d'hériter d'une classe, je m'assure que je pourrai implémenter toutes le
 
 ---
 
-<!-- _class: colonnes -->
+<!-- _class: columns -->
 
 ## (I)nterface Segregation Principle
 
@@ -360,7 +360,7 @@ Je définis une interface pour chaque protocole : `HttpClient`, `FtpClient`, `Ma
 
 ---
 
-<!-- _class: colonnes -->
+<!-- _class: columns -->
 
 ## (D)ependency Inversion Principle
 
@@ -389,7 +389,7 @@ Je référence des interfaces dans les déclarations :
 
 ---
 
-<!-- _class: colonnes -->
+<!-- _class: columns -->
 
 ## DRY : Don't Repeat Yourself
 
@@ -412,7 +412,7 @@ Pour réutiliser un code, je le **mets en facteur** dans une méthode ou une cla
 
 ---
 
-<!-- _class: colonnes dense -->
+<!-- _class: columns dense -->
 
 ## YAGNI : You Ain't Gonna Need It
 
@@ -541,7 +541,7 @@ Pourquoi ? Notez dans un premier temps que :
 
 ---
 
-<!-- _class: chapitre -->
+<!-- _class: chapter -->
 <!-- _paginate: hold -->
 <!-- header: "" -->
 
@@ -662,7 +662,7 @@ Proposition de méthode :
 
 ---
 
-<!-- _class: chapitre -->
+<!-- _class: chapter -->
 <!-- _paginate: hold -->
 <!-- header: "" -->
 
@@ -735,7 +735,7 @@ Pour faire simple, **sans connaissance des patrons, certains choix de conception
 
 ---
 
-<!-- _class: colonnes -->
+<!-- _class: columns -->
 
 ## Les patrons de création
 
@@ -760,7 +760,7 @@ Nous irons un peu plus loin avec :
 
 ---
 
-<!-- _class: colonnes -->
+<!-- _class: columns -->
 
 ## Les patrons de structure
 
@@ -786,7 +786,7 @@ Nous noterons qu'il en existe d'autres :
 
 ---
 
-<!-- _class: colonnes dense -->
+<!-- _class: columns dense -->
 
 ## Les patrons de comportement
 
@@ -818,7 +818,7 @@ Nous nous intéresserons en complément à :
 
 ---
 
-<!-- _class: sable -->
+<!-- _class: accent -->
 
 ## À vous maintenant !
 
@@ -826,7 +826,7 @@ Pour bien comprendre l'intérêt des patrons de conception, nous allons traiter 
 
 ---
 
-<!-- _class: chapitre -->
+<!-- _class: chapter -->
 <!-- _paginate: hold -->
 <!-- header: "" -->
 
@@ -854,7 +854,7 @@ Au-delà des patrons à l'échelle de quelques classes, nous soulignerons l'exis
 
 ---
 
-<!-- _class: chapitre -->
+<!-- _class: chapter -->
 <!-- _paginate: hold -->
 <!-- header: "" -->
 
@@ -881,7 +881,7 @@ Il est **fondamental de respecter les principes de conception** à tous les nive
 
 ---
 
-<!-- _class: fin -->
+<!-- _class: end -->
 <!-- _paginate: skip -->
 <!-- _footer: "" -->
 <!-- header: "" -->

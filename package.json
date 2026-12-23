@@ -4,10 +4,9 @@
   "description": "ENSG - cours patron conception",
   "main": "index.js",
   "scripts": {
-    "theme": "node build.js --theme-only",
     "build": "node build.js",
     "start": "http-server -p 3000 public",
-    "preview": "npm run theme && marp --config-file marp.config.js --images png --allow-local-files --output preview/",
+    "preview": "marp --config-file marp.config.js --images png --allow-local-files --output preview/",
     "test": "markdown-link-check -c markdown-link-check.config.json src/slides"
   },
   "repository": {
@@ -23,6 +22,7 @@
   "homepage": "https://mborne.github.io/cours-patron-conception/",
   "devDependencies": {
     "@marp-team/marp-cli": "^4.5.1",
+    "@mborne/marp-themes": "github:mborne/marp-themes#v0.2.0",
     "http-server": "^14.1.1",
     "markdown-link-check": "^3.15.0"
   }

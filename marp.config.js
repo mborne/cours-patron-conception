@@ -1,7 +1,8 @@
 /**
  * Configuration Marp (utilisée par `npm run build` et l'extension VS Code).
  *
- * Le thème "geodata" est récupéré par `npm run theme` (voir build.js).
+ * Le thème "geodata-paris" est fourni par la dépendance @mborne/marp-themes
+ * (https://github.com/mborne/marp-themes, figée sur un tag dans package.json).
  */
 
 /*
@@ -31,6 +32,6 @@ module.exports = {
     inputDir: './src/slides',
     output: './public',
     html: true,
-    themeSet: ['./theme/geodata.css', './theme/cours.css'],
+    themeSet: ['./node_modules/@mborne/marp-themes/dist/geodata-paris.css', './theme/cours.css'],
     engine: ({ marp }) => marp.use(mdLinksToHtml),
 };
