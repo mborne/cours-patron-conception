@@ -2,7 +2,6 @@
   "name": "cours-patron-conception",
   "version": "1.1.0-pre",
   "description": "ENSG - cours patron conception",
-  "main": "index.js",
   "scripts": {
     "build": "node build.js",
     "start": "http-server -p 3000 public",
@@ -14,7 +13,7 @@
     "url": "git+https://github.com/mborne/cours-patron-conception.git"
   },
   "author": "Mickaël Borne <mborne@users.noreply.github.com>",
-  "license": "UNLICENSED",
+  "license": "(Apache-2.0 AND CC-BY-4.0)",
   "private": true,
   "bugs": {
     "url": "https://github.com/mborne/cours-patron-conception/issues"
