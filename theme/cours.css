@@ -70,3 +70,23 @@ section.dense {
 section.dense pre {
   font-size: 17px;
 }
+
+/* ---------- Contenu visible uniquement à l'impression ---------- */
+
+/*
+ * Ex : lien vers la version en ligne en couverture, présent lors d'un
+ * export PDF depuis le navigateur (Ctrl+P) mais masqué à l'écran.
+ */
+@media not print {
+  .impression {
+    display: none;
+  }
+}
+
+section.title .impression {
+  margin-top: 1.2em;
+}
+
+section.title .impression a {
+  text-decoration: underline;
+}

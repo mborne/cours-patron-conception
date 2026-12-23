@@ -5,6 +5,7 @@ Les présentations (`src/slides/*.md`) sont rendues avec [Marp](https://marp.app
 * `node_modules/@mborne/marp-themes/dist/geodata-paris.css` : thème installé par `npm install` (dépendance figée sur un tag dans `package.json`)
 * `theme/cours.css` : extension du thème pour les besoins du cours (colonnes « à éviter / à privilégier », images centrées, classe `dense`)
 * `marp.config.js` : configuration Marp (réécriture des liens `*.md` en `*.html`)
+* couverture : lien « Version en ligne » visible uniquement à l'impression, pour un export PDF depuis le navigateur (classe `impression` de `theme/cours.css`)
 * `src/slides/redirections/*.html` : pages de redirection copiées à la racine de `public/` (ex : `refactoring.html` vers la fiche [mborne.github.io - Le refactoring](https://mborne.github.io/architecture/refactoring/))
 
 ## Génération de la présentation
