@@ -2,7 +2,7 @@
 
 Cours [Géodata Paris](https://geodata-paris.fr/fr), master TSI
 
-## Resource en ligne
+## Ressources en ligne
 
 Les éléments de ce cours sont disponibles aux URL suivantes :
 

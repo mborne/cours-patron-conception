@@ -84,9 +84,9 @@ De nombreux événements conduiront à modifier le code d'une application :
 
 <!-- _class: dense -->
 
-## Quels sont les critères qualités d'un programme ?
+## Quels sont les critères de qualité d'un programme ?
 
-Il conviendra de **cibler plusieurs critères qualités qui guideront la conception** :
+Il conviendra de **cibler plusieurs critères de qualité qui guideront la conception** :
 
 - **Fiabilité** : faire tourner le programme sans risque de plantage
 - **Maintenabilité** : corriger facilement un bug, mettre à jour les dépendances…
@@ -281,7 +281,7 @@ Nous allons commencer par **5 principes fondamentaux** regroupés dans l'acronym
 
 #### À éviter
 
-Cette classe permet la lecture des communes à partir d'un fichier [ADMINEXPRESS](https://geoservices.ign.fr/adminexpress) et le calcul des statistiques sur les communes.
+Cette classe permet la lecture des communes à partir d'un fichier [ADMINEXPRESS](https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_ADMIN-EXPRESS) et le calcul des statistiques sur les communes.
 
 </div>
 <div class="col privilegier">
@@ -289,7 +289,7 @@ Cette classe permet la lecture des communes à partir d'un fichier [ADMINEXPRESS
 #### À privilégier
 
 - Cette classe permet le calcul des statistiques sur une liste de communes
-- Cette classe lit les communes à partir d'un fichier [ADMINEXPRESS](https://geoservices.ign.fr/adminexpress)
+- Cette classe lit les communes à partir d'un fichier [ADMINEXPRESS](https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_ADMIN-EXPRESS)
 
 </div>
 
@@ -509,7 +509,7 @@ Cette approche est aussi la clé pour **rendre un code unitairement testable** :
 class MonTraitement {
   constructor(private httpClient: HttpClient){}
 
-  async afficheLesCommunes(codePostal: string): void {
+  async afficheLesCommunes(codePostal: string): Promise<void> {
     const url = `https://apicarto.ign.fr/api/codes-postaux/communes/${codePostal}`;
 
     // Non bouchonnable (appel statique) :
@@ -616,7 +616,7 @@ Avec un bon marteau, tous les problèmes sont des clous ! **Un outil est placé 
 
 <div class="center">
     <img src="img/golden-hammer.jpg" alt="Marteau d'or" height="220" />
-    <span class="legende">(Source <a href="http://www.engravingawardsgifts.com/">engravingawardsgifts.com</a>)</span>
+    <span class="legende">(Source <a href="https://eagawards.com/">eagawards.com</a>)</span>
 </div>
 
 Il peut s'agir d'une bibliothèque, d'une base de données, d'une suite de logiciels, etc.
@@ -635,12 +635,12 @@ Ce problème pourra concerner aussi bien des bibliothèques que des API WEB ou e
 
 <!-- _class: dense -->
 
-## Premature Optimisation (1/2)
+## Optimisation prématurée (1/2)
 
 **« Premature optimization is the root of all evil » (Donald Knuth)**
 
 - Gaspillage d'énergie pour des gains médiocres (voire négatifs)
-- Complexité rendant impossible les optimisations globales
+- Complexité rendant impossibles les optimisations globales
 - Complexité mettant en péril la qualité du logiciel (stabilité, maintenabilité, portabilité…)
 
 Exemples :
@@ -652,7 +652,7 @@ Exemples :
 
 <!-- _class: dense -->
 
-## Premature Optimisation (2/2)
+## Optimisation prématurée (2/2)
 
 « Premature optimization is the root of all evil » (Donald Knuth) **mais :**
 
@@ -853,7 +853,7 @@ Au-delà des patrons à l'échelle de quelques classes, nous soulignerons l'exis
 
 - [Injection de dépendance](https://mborne.github.io/architecture/patrons-conception/architecturaux/InjectionDependances/)
 - [Architecture en couches](https://mborne.github.io/architecture/patrons-conception/architecturaux/couches/)
-- [Architecture micro-service](https://mborne.github.io/architecture/patrons-conception/architecturaux/microservices/)
+- [Architecture micro-service](https://mborne.github.io/architecture/patrons-conception/architecturaux/Microservices/)
 - [Model-View-Controller (MVC) et ses nombreuses variantes](https://mborne.github.io/architecture/patrons-conception/architecturaux/MVC/)
 - [Event-Driven architecture (EDA)](https://mborne.github.io/architecture/patrons-conception/architecturaux/EDA/)
 - [MapReduce](https://mborne.github.io/architecture/patrons-conception/architecturaux/MapReduce/)
