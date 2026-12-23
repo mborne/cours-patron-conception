@@ -17,6 +17,12 @@ footer: Les patrons de conception — Mickaël Borne — novembre 2026
 
 ## Comprendre l'intérêt des différents concepts de la POO
 
+<div class="impression">
+
+[Version en ligne](https://mborne.github.io/cours-patron-conception/poo.html)
+
+</div>
+
 ---
 
 <!-- _class: aside -->

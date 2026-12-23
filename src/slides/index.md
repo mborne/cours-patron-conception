@@ -19,6 +19,12 @@ novembre 2026
 
 Mickaël Borne
 
+<div class="impression">
+
+[Version en ligne](https://mborne.github.io/cours-patron-conception/)
+
+</div>
+
 ---
 
 <!-- _class: columns -->
